@@ -1,0 +1,15 @@
+project: savantenvs/siege
+target: siege_siegerc
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/siege_siegerc/testsuite
+
+cmds:
+  # siege -C -R <siegerc>: parse the given resource file (load_conf) and print the configuration.
+  # HOME only needs to be writable: init_config() creates $HOME/.siege on first use.
+  - cmd: /mayhem/siege_siegerc -C -R @@
+    afl: true
+    timeout: 5
+    env:
+      HOME: /tmp

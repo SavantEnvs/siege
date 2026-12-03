@@ -1,0 +1,7 @@
+220 Welcome
+331 Password required
+230-Hello
+230 Logged in
+200 Type set to I
+213 1234
+227 Entering Passive Mode (127,0,0,1,195,80)

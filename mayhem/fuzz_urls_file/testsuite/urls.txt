@@ -1,0 +1,6 @@
+# urls
+HOST=www.example.com
+http://$(HOST)/index.html
+http://${HOST}/form.cgi POST a=1
+
+https://other.example.org:8443/x?y=1

@@ -1,0 +1,1 @@
+WWW-Authenticate: Digest realm="any", nonce="abc", algorithm=MD5-sess, qop=auth

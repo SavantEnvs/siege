@@ -1,0 +1,11 @@
+project: savantenvs/siege
+target: fuzz_ftp_reply
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_ftp_reply/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_ftp_reply
+    libfuzzer: true
+    timeout: 5

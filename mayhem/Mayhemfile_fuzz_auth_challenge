@@ -1,0 +1,11 @@
+project: savantenvs/siege
+target: fuzz_auth_challenge
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_auth_challenge/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_auth_challenge
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,1 @@
+SESSIONID=abc123; Path=/app; Domain=.example.com; Expires=Wed, 09 Jun 2091 10:18:14 GMT; Secure; HttpOnly

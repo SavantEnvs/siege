@@ -1,0 +1,2 @@
+http://example.net/form.cgi POST a=1&b=2
+https://elsewhere.example.org:8443/x

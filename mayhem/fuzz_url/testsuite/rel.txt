@@ -1,0 +1,2 @@
+http://user:pw@www.example.com:8080/dir/file.html?x=1&y=2#frag
+../other/page.html?q=1
